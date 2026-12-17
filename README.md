@@ -1,6 +1,6 @@
 # EMI-CALCULATOR-
 
-A tool names EMI calculator made with HTML, CSS and JavaScript.
+A tool named EMI calculator made with HTML, CSS and JavaScript.
 
 What it is 
 It is a tool to check the lons EMIS 
@@ -19,7 +19,7 @@ You enter the loan amount, number of months, and yearly interest rate. It shows 
 - Handling the 0% intrest without breaking the results and formula
 - in button i do one click instead of onc click
 
-- when you people are making remember to these mistakes 
+- when you are  making this  remember  these mistakes 
 
 How to try it
 Just open index.html in a browser.
