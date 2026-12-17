@@ -16,6 +16,10 @@ You enter the loan amount, number of months, and yearly interest rate. It shows 
  Problems I faced
 - Fixing the spacing and button alignment properly
 - Making the clear button reset all the inputs and the result
+- Handling the 0% intrest without breaking the results and formula
+- in button i do one click instead of onc click
+
+- when you people are making remember to these mistakes 
 
 How to try it
 Just open index.html in a browser.
